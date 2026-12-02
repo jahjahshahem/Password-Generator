@@ -1,0 +1,90 @@
+body {
+    background-color: #1F2937;
+    font-family: Karla, sans-serif;
+}
+
+.container {
+    margin: 115px;
+}
+
+h1 {
+    color: #F9FAFB;
+    font-size: 40px;
+    font-weight: 800;
+}
+
+#password-title {
+    color: #55F991;
+    font-size: 40px;
+    font-weight: 800;
+}
+
+p {
+    color: #D5D4D8;
+    font-size: 20px;
+    font-family: inter, sans-serif;
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+
+button {
+    background-color: #10B981;
+    color: #F9FAFB;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 50px;
+    margin-bottom: 35px;
+    margin-right: 10px;
+}
+
+ #password-length-el{
+    width: 50px;
+    height: 40px;
+    background-color: #273549;
+    border-radius: 6px;
+    color: #D5D4D8;
+    font-family: inter, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    padding: 2px 10px;
+}
+
+.password-container {
+    border-top: 1px solid #2F3E53;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+}
+
+.passwords-box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 35px 24px 115px 0px;
+    width: 220px;
+    height: 40px;
+    background-color: #273549;
+    border-radius: 6px;
+    color: #10B981;
+    font-family: inter, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 2px 10px;
+}
+
+button:hover {
+    background-color: #059669;
+    cursor: pointer;
+}
+
+button:active {
+    background-color: #047857;
+    cursor: pointer;
+}
